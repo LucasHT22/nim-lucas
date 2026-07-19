@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://c0vulbfecppdf"]
+
+[ext_resource type="Script" uid="uid://tmn1mccn6se0" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://tjqvaaaex3em" path="res://scripts/game_state.gd" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://cbjn8dmjnp2ss" path="res://scenes/pile.tscn" id="3_sugp2"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_o5qli")
+
+[node name="GameState" type="Node" parent="."]
+script = ExtResource("2_0wfyh")
+
+[node name="TurnLabel" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="BotButton" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Play with a bot"
+
+[node name="PilesContainer" type="Node2D" parent="."]
+
+[node name="Pile" parent="PilesContainer" instance=ExtResource("3_sugp2")]
+
+[node name="Pile2" parent="PilesContainer" instance=ExtResource("3_sugp2")]
+
+[node name="Pile3" parent="PilesContainer" instance=ExtResource("3_sugp2")]

@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://cbjn8dmjnp2ss"]
+
+[ext_resource type="Script" uid="uid://b4p42vso1rmdu" path="res://scripts/pile.gd" id="1_k74nx"]
+[ext_resource type="PackedScene" uid="uid://cgj0pis1i588y" path="res://scenes/token.tscn" id="2_r2oi1"]
+
+[node name="Pile" type="Node2D"]
+script = ExtResource("1_k74nx")
+token_scene = ExtResource("2_r2oi1")
